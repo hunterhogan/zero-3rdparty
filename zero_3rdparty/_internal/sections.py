@@ -114,6 +114,7 @@ FILENAME_COMMENT_MAP: dict[str, CommentConfig] = {
     "Dockerfile": CommentConfig("#"),
     ".gitignore": CommentConfig("#"),
     ".dockerignore": CommentConfig("#"),
+    "exclude": CommentConfig("#"),
     ".zprofile": CommentConfig("#"),
     ".zshrc": CommentConfig("#"),
     ".env": CommentConfig("#"),
